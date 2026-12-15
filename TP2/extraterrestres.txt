@@ -1,0 +1,28 @@
+Analisis de complejidad temporal:
+    mi algoritmo usa Edmonds-Karp, que implementa Ford-Fulkerson usando BFS para encontrar caminos aumentantes.
+
+    BFS sobre el grafo residual tiene costo:
+
+    O(E)(porque visitamos cada arista una vez por BFS)
+
+
+    Número de iteraciones del ciclo principal:
+    Cada iteración aumenta el flujo a lo largo de un camino aumentante y cada arista puede saturarse a lo sumo capacidad veces, pero en análisis de Edmonds-Karp para grafos con capacidades enteras:
+    Numero de iteraciones=O(V⋅E)
+
+Por tanto, el tiempo total es:
+    O(BFS)⋅O(iteraciones)=O(E)⋅O(V⋅E)=O(V⋅E^2)
+
+
+analisis complejidad espacial:
+    se almacenan:
+
+    Grafo original: V nodos, E aristas → O(V + E)
+
+    Grafo residual: también O(V + E)
+
+    Estructuras auxiliares (padre, visitados, cola) → O(V)
+
+    Por lo tanto, complejidad espacial total: O(V+E)
+
+Coincide con mi propuesta original 

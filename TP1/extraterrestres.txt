@@ -1,0 +1,8 @@
+¿La complejidad de su propuesta es igual a la de su programa?: Voy a analizar el codigo detenidamente
+
+1) Construir matriz n x n => complejidad temporal y espacial o(n^2)
+2) setear dp[i][i] en True => For que recorre n posiciones: Complejidad temporal o(n)
+3) recorro palindromos de longitud 2 => for que recorre desde i a n-1 => Complejidad temporal o(n)
+4) recorro con dos bucles los palindromos de longitud mayores o iguales a 3 =>  complejidad temporal o(n^2)
+
+Complejidad final tanto espacial como temporal: O(N^2) igual que nuestra propuesta original

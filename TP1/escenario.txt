@@ -1,0 +1,24 @@
+Mi complejidad temporal y espacial es la misma que en nuestra propuesta por las siguientes razones:
+
+Sea N la longitud de la lista de sectores, sea M la cantidad de sectores
+
+Temporal
+1) Contar frecuencias: o(N) y actualizar un diccionario: O(1)
+2) Buscar impares: Se itera sobre las claves o(M) como m <= 10 se considera o(1)
+3) Buscar centro: O(1)
+4) Construir izq y derecha: se recorre de 0 a 9 O(1), es o(n) al agregar a las listas izq y derecha cada sector una vez
+5) concatenar el resultado para crear el string: O(N)
+
+Complejidad temporal total: O(n) + o(1) + O(n) + o(n) = O(n)
+
+En Memoria:
+1) Frecuencias: O(m) como m <= 10 es o(1)
+2)impares: O(1) 
+3) izq y derecha son listas con como maximo n/2 elementos: O(N)
+4) Construir string: Tendra n caracteres -> O(N)
+
+Complejidad espacial total: O(n/2) + o(n/2) + o(n) + o(1) aproximado a O(n) 
+
+
+Como n > m no afecta asintoticamente a la complejidad total, asi que puedo afirmar que mi propuesta tiene la misma complejidad
+que mi programa 

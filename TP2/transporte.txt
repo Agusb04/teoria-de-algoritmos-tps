@@ -1,0 +1,15 @@
+Mi algoritmo tiene la misma complejidad temporal y espacial que nuestra propuesta:
+
+Complejidad temporal: Ambos presentan una complejidad temporal de o(2^m) siendo m los distintos subconjuntos posibles
+ya que en el peor caso no se puede podar ninguna rama se llega a esta complejidad exponencial
+
+en la practica es mucho menor la complejidad gracias al efecto de la podar
+
+Complejidad espacial:
+Ambos presentan una complejidad de o(N+M) siendo N los productos y m los subconjuntos posibles
+
+hay un set con los productos restantes, lista de subconjuntos, variables de mayor costo y mejor solucion hasta una determinada llamada recursiva
+
+la profundidad maxima del arbol puede ser igual a la de subconjuntos o(M),y cada llamada tiene una copia de los conjuntos hasta esa llamada
+
+
